@@ -26,10 +26,8 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/favicon.png">
 <script>document.documentElement.classList.add('js');</script>
-<script>
-/* GA4 — 발급 후 아래 id에 측정 ID를 넣으면 바로 수집이 시작됩니다. */
-(function(){var id='G-9X26S64FJF';if(!id)return;window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(s);gtag('js',new Date());gtag('config',id);document.addEventListener('click',function(e){if(!e.target.closest)return;var a=e.target.closest('a[href^="tel:"]');if(a){gtag('event','tel_click',{phone:a.getAttribute('href'),page_location:location.href});return;}var b=e.target.closest('a[href^="sms:"]');if(b){gtag('event','sms_click',{page_location:location.href});return;}var c=e.target.closest('a[href="#booking"]');if(c){gtag('event','booking_click',{page_location:location.href});}},{passive:true});})();
-</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9X26S64FJF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9X26S64FJF');document.addEventListener('click',function(e){if(!e.target.closest)return;var a=e.target.closest('a[href^="tel:"]');if(a){gtag('event','tel_click',{phone:a.getAttribute('href'),page_location:location.href});return;}var b=e.target.closest('a[href^="sms:"]');if(b){gtag('event','sms_click',{page_location:location.href});return;}var c=e.target.closest('a[href="#booking"]');if(c){gtag('event','booking_click',{page_location:location.href});}},{passive:true});</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
