@@ -125,3 +125,13 @@
 @media (max-width:560px){.bk-cta .actions .bk-btn{flex:1 1 100%}}
 .bk-foot{border-top:1px solid var(--bk-line);padding:26px 0 34px;font-size:12.5px;line-height:1.8;color:var(--bk-muted)}
 .bk-foot b{color:var(--bk-ink)}
+
+/* 12-31 고정 사진 가로 크롭(1200x630) + 세로 쇼츠 임베드 */
+.bk-fig { margin: 22px 0 6px; }
+.bk-fig-box { aspect-ratio: 16 / 9; overflow: hidden; background: var(--bk-dark); border: 1px solid var(--bk-line); }
+.bk-fig img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bk-fig figcaption { margin-top: 8px; font-size: 12px; color: var(--bk-muted); line-height: 1.7; }
+.bk-shorts { max-width: 360px; margin: 24px auto; }
+.bk-shorts-box { position: relative; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; background: #000; border: 1px solid var(--bk-line); overflow: hidden; }
+.bk-shorts iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.bk-shorts figcaption { margin-top: 8px; font-size: 12px; color: var(--bk-muted); line-height: 1.7; text-align: center; }
